@@ -1,0 +1,25 @@
+# Mac OS
+.DS_Store
+
+# Go
+/pong-matchmaker/pong-matchmaker
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Visual Studio C++
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.pdb
+*.obj
+*.log
+
+# vcpkg (Just in case you move the vcpkg folder here later)
+vcpkg/
+vcpkg_installed/

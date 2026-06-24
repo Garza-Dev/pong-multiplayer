@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pong-client/pong-client.vcxproj" Id="e20cfff9-d9cb-48e6-9726-ff182ae59525" />
+</Solution>
