@@ -23,3 +23,9 @@ x86/
 # vcpkg (Just in case you move the vcpkg folder here later)
 vcpkg/
 vcpkg_installed/
+
+# CMake / CLion
+cmake-build-*/
+build/
+build_release/
+.idea/
